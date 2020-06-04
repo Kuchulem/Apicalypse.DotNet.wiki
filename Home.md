@@ -9,7 +9,7 @@ You will find there the full documentation for the tibrary.
 ### [[Installing Apicalyse.DotNet|get-started#installing-Apicalypse.DotNet]]
 
 ### [[Entry point|get-started#entry-point]]
-
+***
 ## [[Library reference|library-reference]]
 
 ### [[Instanciation|library-reference#instanciation]]
@@ -17,5 +17,5 @@ You will find there the full documentation for the tibrary.
 ### [[Preparing a query|library-reference#preparing-a-query]]
 
 ### [[Sending the query|library-reference#preparing-a-query]]
-
+***
 ## [[Examples|examples]]
