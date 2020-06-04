@@ -6,6 +6,13 @@ IGDB is a database for video games. It provides tons of informations and is well
 
 For a fully implemented sample about that API see my [IGDB.DotNet library](https://github.com/Kuchulem/IGDB.DotNet).
 
+> **Table of Content**
+> - [Prerequisites](#prerequisites)
+> - [Instantiation](#instantiation)
+> - [Preparing a query](#preparing-a-query)
+> - [Sending the query](#sending-the-query)
+> - [Put it all together](#put|it-all-together)
+
 ## Prerequisites
 
 You will need in your project the endpoint models classes for the API you wish to call.
@@ -252,4 +259,70 @@ Use the `Search(string)` method to add a `search` statement :
 ```csharp
 builder.Search("bar");
 // >> : search "bar";
+```
+
+## Sending the query
+
+Once the query is prepare, we will need to build it to get an `ApicalypseRequest` instance. Witch is what will be used to send the request.
+
+```csharp
+var request = builder.Build();
+```
+
+To send the request, we will use the `Send(HttpClient,string)` method of the request we got earlyer.
+
+The sencond parameter `(string) endpoint` is the endpoint path to append to the url that should have already been set to the `HttpClient`.
+
+```csharp
+using(var client = new HttpClient() { BaseAddress = "https://basepath.to.api" })
+{
+    // prepare you http client with credentials or any required
+    // auth methods
+    // ...
+    HttpMessageResponse response = request.Send(client, "artworks");
+    if(response.IsSuccessStatusCode)
+    {
+        var content = await response.Content.ReadAsStringAsync();
+        // do your magic here :)
+    }
+}
+```
+
+You can also use a generic to map the response content to the client class you used for the `Select<TSelect>()` method :
+
+```csharp
+IEnumerable<ArtworkClient> artworks = null;
+
+using(var client = new HttpClient() { BaseAddress = "https://basepath.to.api" })
+{
+    // prepare you http client with credentials or any required
+    // auth methods
+    // ...
+    artworks = request.Send<ArtworkClient>(client, "artworks");
+}
+```
+
+## Put it all together
+
+Let's have a look to a functionnal exemple with IGBD API.
+
+```csharp
+
+using(var client = new HttpClient() { BaseAddress = "https://api-v3.igdb.com" })
+{
+    // IGDB requires a user key header
+    client.DefaultRequestHeaders.Add("user-key", "your personnal token");
+
+    var artworks = (new RequestBuilder<Artwork>)
+        .Select<ArtworkClient>()
+        .Where(a => a.Height >= 1080 && a.Width >= 1920)
+        .Take(10)
+        .Skip(20)
+        .OrderBy(a => a.Width)
+        .Build()
+        .Send<Artwork>(client, "artworks");
+
+    foreach(var artwork in artworks)
+        Console.WriteList($"Found {artwork.Url}");
+}
 ```
