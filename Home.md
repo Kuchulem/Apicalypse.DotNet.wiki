@@ -6,7 +6,7 @@ You will find there the full documentation for the tibrary.
 
 ## [[Get started|get-started]]
 
-### [[Installing Apicalyse.DotNet|get-started#installing-Apicalypse.DotNet]]
+### [[Installing Apicalyse.DotNet|get-started#installing-apicalypsedotnet]]
 
 ### [[Entry point|get-started#entry-point]]
 ***
