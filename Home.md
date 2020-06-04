@@ -12,7 +12,7 @@ You will find there the full documentation for the tibrary.
 ***
 ## [[Library reference|library-reference]]
 
-### [[Instanciation|library-reference#instanciation]]
+### [[Instantiation|library-reference#instantiation]]
 
 ### [[Preparing a query|library-reference#preparing-a-query]]
 
