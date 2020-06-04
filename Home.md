@@ -6,9 +6,9 @@ You will find there the full documentation for the tibrary.
 
 ## [[Get started|get-started]]
 
-### [[Installing Apicalyse.DotNet|get-started#installing-apicalypsedotnet]]
+### [[Installing the nuget package|get-started#nuget-package]]
 
-### [[Entry point|get-started#entry-point]]
+### [[From the source|get-started#from-the-source]]
 ***
 ## [[Library reference|library-reference]]
 
