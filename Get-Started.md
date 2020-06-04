@@ -1,4 +1,6 @@
-# Installing Apicalyse.DotNet
+This page explains how to install the library.
+
+You can install it from the nuget package (from the package manager) witch is recommended or from the source as an embeded library.
 
 ## Nuget Package
 
@@ -33,7 +35,7 @@ You can install the package for a project that is not the default one :
 Install-Package Apicalypse.DotNet -ProjectName YourMagicalProject
 ```
 
-## Embeded library
+## From the source
 
 This is not recommended, unless ou want to edit the lib (please contribute) or need debugging.
 
