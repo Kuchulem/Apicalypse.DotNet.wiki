@@ -2,20 +2,6 @@ Welcome to the Apicalypse.DotNet wiki!
 
 You will find there the full documentation for the tibrary.
 
-# Summary
+To know how to install the library let's go to [[Get started|Get-started]].
 
-## [[Get started|get-started]]
-
-### [[Installing the nuget package|get-started#nuget-package]]
-
-### [[From the source|get-started#from-the-source]]
-***
-## [[Library reference|library-reference]]
-
-### [[Instantiation|library-reference#instantiation]]
-
-### [[Preparing a query|library-reference#preparing-a-query]]
-
-### [[Sending the query|library-reference#preparing-a-query]]
-***
-## [[Examples|examples]]
+To see how to use the lib, please be my guess in [[Library Reference|Library-Reference]]
