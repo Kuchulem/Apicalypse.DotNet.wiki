@@ -1,4 +1,4 @@
-This attributes allows the [RequestBuilder&lt;T&gt;.Select&lt;TSelect&gt;()](RequestBuilder.Select-Method#selecttselect) method to identifiy the properties that should not be added to the list of selected properties. 
+This attribute allows the [RequestBuilder&lt;T&gt;.Select&lt;TSelect&gt;()](RequestBuilder.Select-Method#selecttselect) method to identifiy the properties that should not be added to the list of selected properties. 
 
 ```csharp
 class Person
@@ -31,4 +31,4 @@ class Person
 
 the fields statement will be : `fields first_name;`
 
-> **Note :** the `current_job` in the first example is simply removed.
+> **Note :** the `current_job` field in the first example is simply removed.
