@@ -37,4 +37,4 @@ class Person
 
 the fields statement will be : `fields first_name,current_job.designation,current_job.slug;`
 
-> **Note :** the `current_job` in the first example is replaced by the two fields for its properties. The resulting value will be an object with the two prerties set.
+> **Note :** the `current_job` in the first example is replaced by the two fields for its properties. The resulting value will be an object with the two properties set.
