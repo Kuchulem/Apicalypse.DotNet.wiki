@@ -2,6 +2,8 @@ Welcome to the Apicalypse.DotNet wiki!
 
 You will find there the full documentation for the tibrary.
 
-To know how to install the library let's go to [[Get started|Get-started]].
-
-To see how to use the lib, please be my guest in [[Library Reference|Library-Reference]]
+## Summary
+- Installation : [Get started|Get-started]]
+- Usage : [Library Reference|Library-Reference]]
+- Signaling an issue or missing feature : [[Issues|Issues]]
+- Contributing : [[Contributing|Conributing]]
