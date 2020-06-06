@@ -4,7 +4,10 @@ Sets the list of fields to be selected from an Apicalypse query language based A
 
 ## Overloads
 
-
+| Method | Description |
+| -- | -- |
+| [Select(Expression&lt;Func&lt;T, object&gt;&gt;)](#selectexpressionfunct-object-predicate) |Sets the fields for the query from a predicate listing the properties to display. |
+| [Select&lt;TSelected&gt;](#selecttselect) | Uses the `TSelect` type class as the list of fields to be selected in the query. |
 
 ## Select(Expression&lt;Func&lt;T, object&gt;&gt; predicate)
 
@@ -14,13 +17,13 @@ The `T` generic comes from the instanciation of the `RequestBuilder<T>` class.
 
 ### Parameters
 
-`predicate` [Expression](https://docs.microsoft.com/fr-fr/dotnet/api/system.linq.expressions.expression-1?view=netstandard-2.1)&lt;[Func](https://docs.microsoft.com/fr-fr/dotnet/api/system.func-1?view=netstandard-2.1)<[[T|RequestBuilder-Class#generic]], [object](https://docs.microsoft.com/fr-fr/dotnet/api/system.object?view=netstandard-2.1)>> 
+`predicate` [Expression](https://docs.microsoft.com/fr-fr/dotnet/api/system.linq.expressions.expression-1?view=netstandard-2.1)&lt;[Func](https://docs.microsoft.com/fr-fr/dotnet/api/system.func-1?view=netstandard-2.1)<[T](RequestBuilder-Class#type-parameters), [object](https://docs.microsoft.com/fr-fr/dotnet/api/system.object?view=netstandard-2.1)&gt;&gt;
 
-A predicate returning either a property from the `T` generic.
+A predicate returning either a property or a list of properties from the `T` generic.
 
 ### Returns
 
-[[RequestBuilder&lt;T&gt;|RequestBuilder-Class]]
+[RequestBuilder&lt;T&gt;](RequestBuilder-Class)
 
 the instance of the request builder. Allowing to chain the methods.
 
