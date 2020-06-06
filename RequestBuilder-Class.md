@@ -27,3 +27,4 @@ This class does not provide any public properties.
 | [Search](RequestBuilder.Search-Method) | Adds a search filter to the query. Correspond to the `search` statement |
 | [Take](RequestBuilder.Take-Method) | sets the number of elements to get from the query. Correspond to the `limit` statement |
 | [Skip](RequestBuilder.Skip-Method) | Sets the offset from witch to start returning data from the query. Correspond to the `offset` statement |
+| [Build](RequestBuilder.Build-Method) | Builds the query and provides a `ApicalypseRequest` instance |

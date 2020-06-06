@@ -62,6 +62,11 @@ Uses the `TSelect` type class as the list of fields to be selected in the query.
 `TSelect`
 The type class from witch to gather the properties that will be converted to selected fields in the query.
 
+> You can use the [Include](IncludeAttribute-Class) attribute on the properties of the class to include propoerties from linked entities.
+>
+>The [Exclude](ExcludeAttribute-Class) attribute will allow you to not include the properties that bears it.
+
+
 ### Returns
 
 [[RequestBuilder&lt;T&gt;|RequestBuilder-Class]]
@@ -93,3 +98,5 @@ builder.Select<ClientModel.Person>();
 ```
 
 Results in `fields first_name,last_name,age;`
+
+To provide 
