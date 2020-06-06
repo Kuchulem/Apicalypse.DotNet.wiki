@@ -16,4 +16,4 @@ This class does not provide any public properties.
 
 | Method | Description |
 | -- | -- |
-| [Select](https://github.com/Kuchulem/Apicalypse.DotNet/wiki/RequestBuilder.Select-Method) | Sets the fields to select in the query |
+| [Select](RequestBuilder.Select-Method) | Sets the fields to select in the query |
