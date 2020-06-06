@@ -177,7 +177,7 @@ using(var client = new HttpClient())
     // Adds any auth mechanism needed
     client.DefaultRequestHeaders.Add("api-key", "SomeApiKey");
     // the second parameter is the endpoint for the query, here resulting in url https://api.contoso.com/v1/persons
-    response = request.Send(client, "persons");
+    response = await request.Send(client, "persons");
 }
 
 if(response.IsSuccessStatusCode)
@@ -205,7 +205,7 @@ using(var client = new HttpClient())
     client.DefaultRequestHeaders.Add("api-key", "SomeApiKey");
     // the second parameter is the endpoint for the query, here resulting in url https://api.contoso.com/v1/persons
     // the generic passed in the send query indicates the type of objects the result will contain
-    result = request.Send<MyApp.Models.Person>(client, "persons");
+    result = await request.Send<MyApp.Models.Person>(client, "persons");
 }
 
 if(response.IsSuccessStatusCode)
