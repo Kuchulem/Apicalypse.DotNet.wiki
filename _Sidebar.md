@@ -1,4 +1,4 @@
 # Summary
 
-[Home](home)
- - [Library reference](Library-Reference)
+## [Home](home)
+### [Library reference](Library-Reference)
