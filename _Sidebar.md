@@ -1,8 +1,15 @@
 # Summary
 
 ## [Home](home)
+
+### [Installation](Installation)
+
+### [Get started](Get-Started)
+
 ### [Library reference](Library-Reference)
+
 #### [RequestBuilder Class](RequestBuilder-Class)
+
 ##### [RequestBuilder.Select Method](RequestBuilder.Select-Method)
 
 ##### [RequestBuilder.Exclude Method](RequestBuilder.Exclude-Method)
@@ -21,10 +28,12 @@
 
 ##### [RequestBuilder.Build Method](RequestBuilder.Build-Method)
 
-##### [IEnumerable<T>.IsContainedIn Method](IEnumerableExtensions.IsContainedIn-Method)
-
 #### [ApicalypseRequest Class](ApicalypseRequest-Class)
 
 ##### [ApicalypseRequest.Send Method](ApicalypseRequest.Send-Method)
 
-### [Exemple](Example)
+#### [Include Attribute](IncludeAttribute-Class)
+
+#### [Exclude Attribute](ExcludeAttribute-Class)
+
+#### [IEnumerable<T>.IsContainedIn Extension Method](IEnumerableExtensions.IsContainedIn-Method)
