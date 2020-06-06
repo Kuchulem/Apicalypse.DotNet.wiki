@@ -1,4 +1,4 @@
-This attributes allows the [RequestBuilder&lt;T&gt;.Select&lt;TSelect&gt;()](RequestBuilder.Select-Method#selecttselect) method to identifiy the properties of linked entities and add their own properties to the list of selected properties. 
+This attribute allows the [RequestBuilder&lt;T&gt;.Select&lt;TSelect&gt;()](RequestBuilder.Select-Method#selecttselect) method to identifiy the properties of linked entities and add their own properties to the list of selected properties. 
 
 ```csharp
 class Job
