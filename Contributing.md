@@ -162,10 +162,10 @@ namespace Apicalypse.DotNet
 {
     public class SomeNewClass
     {
-        public string MyPublicProperty { get; set; }
-        protected string MyProtectedProperty;
-        private string MyPrivateProperty;
         private readonly myReadonlyProperty;
+        private string MyPrivateProperty;
+        protected string MyProtectedProperty;
+        public string MyPublicProperty { get; set; }
 
         public SomeNewClass(string myReadonlyProperty)
         {
@@ -212,3 +212,11 @@ public void SomeMethod(
 {
 }
 ```
+
+# Comments
+
+Every public artifact (Class, method, property, etc.) should be commented.
+
+For Classes the class itself can be ommited as long as the constructors are commented.
+
+If code is explicit and well written, inner comments can be ommited.
