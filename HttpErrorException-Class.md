@@ -18,7 +18,7 @@ catch (HttpErrorException e)
 
 ### Properties
 
-`StatusCode` [HttpStatusCode]([CaseContract-Enum](https://docs.microsoft.com/fr-fr/dotnet/api/system.net.httpstatuscode?view=netstandard-2.1))
+`StatusCode` [HttpStatusCode](https://docs.microsoft.com/fr-fr/dotnet/api/system.net.httpstatuscode?view=netstandard-2.1)
 
 The status code returned by the failed request.
 

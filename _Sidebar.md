@@ -20,6 +20,10 @@
 
 #### [Exclude Attribute](ExcludeAttribute-Class)
 
+#### [HttpErrorException Class](HttpErrorException-Class)
+
+#### [InvalidPredicateException Class](InvalidPredicateException-Class)
+
 #### [IEnumerable<T>.IsContainedIn Extension Method](IEnumerableExtensions.IsContainedIn-Method)
 
 
