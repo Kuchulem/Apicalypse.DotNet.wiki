@@ -14,4 +14,4 @@ This page defines the public entry points for the library.
 
 ## Exemple
 
-A fully featured example is available [here](Example.md).
+A fully featured example is available [here](Get-Started).

@@ -67,7 +67,7 @@ Then instanciate the [RequestBuilder<T>](RequestBuilder-Class).
 var builder = new RequestBuilder<API.Models.Person>();
 ```
 
-The [RequestBuilder&lt;API.Models.Person&gt;()](RequestBuilder-Class.md) constructor creates a new instance of th builder using the API model `Person` as generic to feed the various methods predicates to build the query.
+The [RequestBuilder&lt;API.Models.Person&gt;()](RequestBuilder-Class) constructor creates a new instance of th builder using the API model `Person` as generic to feed the various methods predicates to build the query.
 
 And start preparing the query :
 
@@ -105,13 +105,13 @@ The [Select&lt;MyApp.Models.Person&gt;()](RequestBuilder.Select-Method#selecttse
 
 The [Where(predicate)](RequestBuilder.Where-Method) set the filters to apply in the `where` clause of the query. More [here](RequestBuilder.Where-Method).
 
-> **Note :** The [IEnumerable&lt;T&gt;.IsContainedIn(IEnumerable&lt;T&gt;)](IEnumerableExtensions.IsContainedIn-Method.md) method is an extension method that need the `Apicalypse.Extensions` assembly to be included.
+> **Note :** The [IEnumerable&lt;T&gt;.IsContainedIn(IEnumerable&lt;T&gt;)](IEnumerableExtensions.IsContainedIn-Method) method is an extension method that need the `Apicalypse.Extensions` assembly to be included.
 
 > **Note :** The [Where(predicate)](RequestBuilder.Where-Method) method supports lots of comparison operations. Have a look [here](RequestBuilder.Where-Method#comparison-operations) to get the list.
 
-The [OrderBy(predicate)](RequestBuilder.OrderBy-Method.md) and [OrderByDescending(predicate)](RequestBuilder.OrderByDescending-Method.md) sets the `sort` statement of the query.
+The [OrderBy(predicate)](RequestBuilder.OrderBy-Method) and [OrderByDescending(predicate)](RequestBuilder.OrderByDescending-Method) sets the `sort` statement of the query.
 
-The [Take(count)](RequestBuilder.Take-Method.md) and [Skip(count)](RequestBuilder.Skip-Method.md) methods sets the pagination with respectively the `limit` and `offset` statements of the query.
+The [Take(count)](RequestBuilder.Take-Method) and [Skip(count)](RequestBuilder.Skip-Method) methods sets the pagination with respectively the `limit` and `offset` statements of the query.
 
 In the Apicalypse synthax this query will result in :
 
