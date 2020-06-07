@@ -8,5 +8,5 @@ Feel free to fill an issue if you found it incomplete.
 - Installation : [here](Installation)
 - Get Started : [here](Get-Started)
 - Library Reference : [here](Library-Reference)
-- Signaling an issue or missing feature : *comming soon*
-- Contributing : *comming soon*
+- Signaling an issue or missing feature : [here](Signaling-[An-Issue)
+- Contributing : [here](Contributing)

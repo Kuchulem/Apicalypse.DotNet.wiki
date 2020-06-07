@@ -26,4 +26,6 @@
 
 #### [IEnumerable<T>.IsContainedIn Extension Method](IEnumerableExtensions.IsContainedIn-Method)
 
+### [Signaling an Issue](Signaling-An-Issue)
 
+### [Contributing](Contributing)
