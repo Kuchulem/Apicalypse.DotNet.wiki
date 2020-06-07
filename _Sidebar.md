@@ -12,8 +12,14 @@
 
 #### [ApicalypseRequest Class](ApicalypseRequest-Class)
 
+#### [RequestBuilderConfiguration Class](RequestBuilderConfiguration-Class)
+
+#### [CaseContract Enum](CaseContract-Enum)
+
 #### [Include Attribute](IncludeAttribute-Class)
 
 #### [Exclude Attribute](ExcludeAttribute-Class)
 
 #### [IEnumerable<T>.IsContainedIn Extension Method](IEnumerableExtensions.IsContainedIn-Method)
+
+
