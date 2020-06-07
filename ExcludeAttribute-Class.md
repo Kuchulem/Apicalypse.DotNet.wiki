@@ -1,3 +1,6 @@
+> Namespace : `Apicalypse.DotNet.Attributes`<br/>
+> Inheritance : [Object](https://docs.microsoft.com/fr-fr/dotnet/api/system.object?view=netstandard-2.1) -> [Attribute](https://docs.microsoft.com/fr-fr/dotnet/api/system.attribute?view=netstandard-2.1) -> ExcludeAttribute
+
 This attribute allows the [RequestBuilder&lt;T&gt;.Select&lt;TSelect&gt;()](RequestBuilder.Select-Method#selecttselect) method to identifiy the properties that should not be added to the list of selected properties. 
 
 ```csharp

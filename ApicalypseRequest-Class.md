@@ -1,3 +1,6 @@
+> Namespace : `Apicalypse.DotNet`<br/>
+> Inheritance : [Object](https://docs.microsoft.com/fr-fr/dotnet/api/system.object?view=netstandard-2.1) -> ApicalypseRequest
+
 This class is used to call the API when the request has been built by the [RequestBuilder<T>](RequestBuilder-Class).
 
 ```csharp

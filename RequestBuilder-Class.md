@@ -1,3 +1,6 @@
+> Namespace : `Apicalypse.DotNet`<br/>
+> Inheritance : [Object](https://docs.microsoft.com/fr-fr/dotnet/api/system.object?view=netstandard-2.1) -> RequestBuilder&lt;T&gt;
+
 The is the entry point of the library. Whenever you need to call an API using the Apicalypse query language, you will need an instance of the `RequestBuilder`.
 
 ```csharp
