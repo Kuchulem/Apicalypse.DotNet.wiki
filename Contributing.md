@@ -62,7 +62,7 @@ If the varialbe is not initialized on declaration declare it with its type.
 
 ```csharp
 var count = 3; // OK
-int count = 3; // wrong. 3 is explicit for a string
+int count = 3; // wrong. 3 is explicit for an int
 
 long count  = 3;// OK : 3 is explicit for an int, not a long.
 
